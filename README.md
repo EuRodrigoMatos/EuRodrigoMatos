@@ -118,8 +118,8 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=EuRodrigoMatos&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EuRodrigoMatos&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=EuRodrigoMatos&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=3600"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EuRodrigoMatos&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=3600"/>
 </div>
 
 <div align="center">
@@ -145,11 +145,6 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
   <a href="https://github.com/EuRodrigoMatos">
     <img src="https://img.shields.io/badge/GitHub-EuRodrigoMatos-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8"/>
   </a>
-
-  <!-- Adicione seu LinkedIn quando quiser / Add your LinkedIn when ready -->
-  <!-- <a href="https://linkedin.com/in/SEU-PERFIL">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a> -->
 
 </div>
 
