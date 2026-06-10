@@ -1,0 +1,42 @@
+name: Generate GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Generate Stats Card
+        uses: teoxoy/profile-readme-stats@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          card: stats
+          options: >
+            theme=tokyonight&hide_border=true&show_icons=true&count_private=true&include_all_commits=true
+          path: profile/stats.svg
+
+      - name: Generate Top Langs Card
+        uses: teoxoy/profile-readme-stats@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          card: top-langs
+          options: >
+            theme=tokyonight&hide_border=true&layout=compact&langs_count=6
+          path: profile/top-langs.svg
+
+      - name: Commit files
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add profile/
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update GitHub stats"
+          git push
