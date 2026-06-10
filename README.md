@@ -43,6 +43,7 @@ Sou **Desenvolvedor Full Stack** especializado em construir sistemas completos p
 - 🌾 Criador do **PantaVisita** — visitas técnicas em lavouras
 - 🖥️ Criador do **PantaConect** — ERP corporativo Dark Mode
 - 📡 Painel de **monitoramento de rede** estilo Zabbix
+- 🖥️ Criador do **PantanalAGT** — monitoramento de frota Windows com agente leve
 - ⚡ Apaixonado por **código limpo** e **UI/UX excepcional**
 - 🤝 Aberto a freela, remoto e colaborações
 
@@ -56,6 +57,7 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 - 🌾 Creator of **PantaVisita** — crop field inspection system
 - 🖥️ Creator of **PantaConect** — corporate ERP in Dark Mode
 - 📡 **Network monitoring panel** inspired by Zabbix
+- 🖥️ Creator of **PantanalAGT** — lightweight Windows fleet monitoring agent
 - ⚡ Passionate about **clean code** and **exceptional UI/UX**
 - 🤝 Open to freelance, remote work, and collaboration
 
@@ -97,6 +99,16 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 
 ---
 
+### 🖥️ PantanalAGT
+
+| 🇧🇷 | 🇺🇸 |
+|---|---|
+| Sistema de monitoramento de frota Windows com arquitetura agente/servidor. Um agente leve roda em segundo plano via **Windows Task Scheduler** sob contexto `SYSTEM`, enviando **heartbeats a cada 60 segundos** para um servidor central. Coleta métricas de CPU, RAM, disco, uptime, usuário logado, programas instalados e geolocalização por IP. Monitora DVRs de câmeras via **ping e varredura de rede**. Dashboard web com status online/offline em tempo real, histórico de sessões, mapa geográfico de ativos e sistema de alertas para DVRs offline. | Windows fleet monitoring system with agent/server architecture. A lightweight agent runs silently in the background via **Windows Task Scheduler** under `SYSTEM` context, sending **heartbeats every 60 seconds** to a central server. Collects CPU, RAM, disk, uptime, logged user, installed software, and IP-based geolocation. Monitors security DVRs via **ping and network scanning**. Web dashboard with real-time online/offline status, session history, asset geolocation map, and DVR offline alerting. |
+
+`Python` `FastAPI` `PostgreSQL` `Windows Task Scheduler` `REST API` `Agent Architecture` `Network Monitoring` `Geolocation` `Dashboard` `Dark UI`
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages & Frameworks**
@@ -118,8 +130,8 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=EuRodrigoMatos&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EuRodrigoMatos&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
+  <img height="165em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=EuRodrigoMatos&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+  <img height="165em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=EuRodrigoMatos&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
 </div>
 
 <div align="center">
