@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+Rodrigo+Matos;PHP+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+PostgreSQL;Solu%C3%A7%C3%B5es+reais+para+o+Agroneg%C3%B3cio;Real+solutions+for+Agribusiness;Dark+UI+%E2%80%A2+Dashboards+%E2%80%A2+Monitoring+Systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+Rodrigo+Matos;PHP+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+PostgreSQL;Real+solutions+for+Agribusiness;Dark+UI+%E2%80%A2+Dashboards+%E2%80%A2+Monitoring+Systems" />
 </div>
 
 <br/>
@@ -111,7 +111,7 @@ I'm a Full Stack Developer specialized in building complete systems for Agribusi
 
 ## 🛠️ Tech Stack
 
-### Languages & Frameworks
+**Languages & Frameworks**
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=php,react,ts,js,python,html,css" />
@@ -119,7 +119,7 @@ I'm a Full Stack Developer specialized in building complete systems for Agribusi
 
 <br/>
 
-### Database & Tools
+**Database & Tools**
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=postgresql,git,vscode,linux" />
