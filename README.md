@@ -38,13 +38,13 @@
 
 ### 🇧🇷 Português
 
-Sou **Desenvolvedor Full Stack** especializado em construir sistemas completos para o **Agronegócio** — da arquitetura de banco de dados até interfaces modernas em Dark Mode. Transformo operações complexas do campo em ferramentas digitais intuitivas.
+Sou Desenvolvedor Full Stack especializado em construir sistemas completos para o Agronegócio — da arquitetura de banco de dados até interfaces modernas em Dark Mode. Transformo operações complexas do campo em ferramentas digitais intuitivas.
 
-- 🌾 Criador do **PantaVisita** — visitas técnicas em lavouras
-- 🖥️ Criador do **PantaConect** — ERP corporativo Dark Mode
-- 📡 Painel de **monitoramento de rede** estilo Zabbix
-- 🖥️ Criador do **PantanalAGT** — monitoramento de frota Windows com agente leve
-- ⚡ Apaixonado por **código limpo** e **UI/UX excepcional**
+- 🌾 Criador do PantaVisita — visitas técnicas em lavouras
+- 🖥️ Criador do PantaConect — ERP corporativo Dark Mode
+- 📡 Painel de monitoramento de rede estilo Zabbix
+- 🖥️ Criador do PantanalAGT — monitoramento de frota Windows com agente leve
+- ⚡ Apaixonado por código limpo e UI/UX excepcional
 - 🤝 Aberto a freela, remoto e colaborações
 
 </td>
@@ -52,13 +52,13 @@ Sou **Desenvolvedor Full Stack** especializado em construir sistemas completos p
 
 ### 🇺🇸 English
 
-I'm a **Full Stack Developer** specialized in building complete systems for **Agribusiness** — from database architecture to modern dark-themed UIs. I turn complex field operations into intuitive digital tools.
+I'm a Full Stack Developer specialized in building complete systems for Agribusiness — from database architecture to modern dark-themed UIs. I turn complex field operations into intuitive digital tools.
 
-- 🌾 Creator of **PantaVisita** — crop field inspection system
-- 🖥️ Creator of **PantaConect** — corporate ERP in Dark Mode
-- 📡 **Network monitoring panel** inspired by Zabbix
-- 🖥️ Creator of **PantanalAGT** — lightweight Windows fleet monitoring agent
-- ⚡ Passionate about **clean code** and **exceptional UI/UX**
+- 🌾 Creator of PantaVisita — crop field inspection system
+- 🖥️ Creator of PantaConect — corporate ERP in Dark Mode
+- 📡 Network monitoring panel inspired by Zabbix
+- 🖥️ Creator of PantanalAGT — lightweight Windows fleet monitoring agent
+- ⚡ Passionate about clean code and exceptional UI/UX
 - 🤝 Open to freelance, remote work, and collaboration
 
 </td>
@@ -89,7 +89,7 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 
 ---
 
-### 📡 Monitoramento / Monitoring Panel
+### 📡 Painel de Monitoramento / Monitoring Panel
 
 | 🇧🇷 | 🇺🇸 |
 |---|---|
@@ -103,7 +103,7 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 
 | 🇧🇷 | 🇺🇸 |
 |---|---|
-| Sistema de monitoramento de frota Windows com arquitetura agente/servidor. Um agente leve roda em segundo plano via **Windows Task Scheduler** sob contexto `SYSTEM`, enviando **heartbeats a cada 60 segundos** para um servidor central. Coleta métricas de CPU, RAM, disco, uptime, usuário logado, programas instalados e geolocalização por IP. Monitora DVRs de câmeras via **ping e varredura de rede**. Dashboard web com status online/offline em tempo real, histórico de sessões, mapa geográfico de ativos e sistema de alertas para DVRs offline. | Windows fleet monitoring system with agent/server architecture. A lightweight agent runs silently in the background via **Windows Task Scheduler** under `SYSTEM` context, sending **heartbeats every 60 seconds** to a central server. Collects CPU, RAM, disk, uptime, logged user, installed software, and IP-based geolocation. Monitors security DVRs via **ping and network scanning**. Web dashboard with real-time online/offline status, session history, asset geolocation map, and DVR offline alerting. |
+| Sistema de monitoramento de frota Windows com arquitetura agente/servidor. Um agente leve roda em segundo plano via Windows Task Scheduler sob contexto SYSTEM, enviando heartbeats a cada 60 segundos para um servidor central. Coleta métricas de CPU, RAM, disco, uptime, usuário logado, programas instalados e geolocalização por IP. Monitora DVRs de câmeras via ping e varredura de rede. Dashboard web com status online/offline em tempo real, histórico de sessões, mapa geográfico de ativos e sistema de alertas para DVRs offline. | Windows fleet monitoring system with agent/server architecture. A lightweight agent runs silently in the background via Windows Task Scheduler under SYSTEM context, sending heartbeats every 60 seconds to a central server. Collects CPU, RAM, disk, uptime, logged user, installed software, and IP-based geolocation. Monitors security DVRs via ping and network scanning. Web dashboard with real-time online/offline status, session history, asset geolocation map, and DVR offline alerting. |
 
 `Python` `FastAPI` `PostgreSQL` `Windows Task Scheduler` `REST API` `Agent Architecture` `Network Monitoring` `Geolocation` `Dashboard` `Dark UI`
 
@@ -111,7 +111,7 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 
 ## 🛠️ Tech Stack
 
-**Languages & Frameworks**
+### Languages & Frameworks
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=php,react,ts,js,python,html,css" />
@@ -119,7 +119,7 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 
 <br/>
 
-**Database & Tools**
+### Database & Tools
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=postgresql,git,vscode,linux" />
@@ -144,9 +144,9 @@ I'm a **Full Stack Developer** specialized in building complete systems for **Ag
 
 <div align="center">
 
-**🇧🇷** Vamos conversar! Estou aberto a oportunidades, freelas e colaborações.
+🇧🇷 Vamos conversar! Estou aberto a oportunidades, freelas e colaborações.
 
-**🇺🇸** Let's talk! I'm open to opportunities, freelance, and collaboration.
+🇺🇸 Let's talk! I'm open to opportunities, freelance, and collaboration.
 
 <br/>
 
